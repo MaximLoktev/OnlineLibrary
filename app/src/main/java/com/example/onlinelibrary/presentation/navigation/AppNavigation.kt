@@ -16,11 +16,11 @@ fun AppNavigation(navController: NavHostController) {
         navController = navController,
         startDestination = Screen.Library.route
     ) {
-        composable(Screen.Library.route) { Placeholder("Библиотека (Главная)") }
-        composable(Screen.Events.route) { Placeholder("Афиша мероприятий") }
-        composable(Screen.Booking.route) { Placeholder("Мои бронирования") }
-        composable(Screen.Services.route) { Placeholder("Сервисы и услуги") }
-        composable(Screen.Profile.route) { Placeholder("Профиль пользователя") }
+        composable(Screen.Library.route) { Placeholder("Книги") }
+        composable(Screen.Events.route) { Placeholder("Афиша") }
+        composable(Screen.Booking.route) { Placeholder("Бронирование") }
+        composable(Screen.Services.route) { Placeholder("Сервисы") }
+        composable(Screen.Profile.route) { Placeholder("Профиль") }
     }
 }
 
